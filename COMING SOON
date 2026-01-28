@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chai Culture | Coming Soon</title>
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #3b2f2f, #d4af37);
+    font-family: Georgia, serif;
+    color: #fffaf0;
+    text-align: center;
+  }
+
+  .box {
+    background: rgba(0,0,0,0.4);
+    padding: 35px 25px;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 420px;
+  }
+
+  h1 {
+    color: #f5deb3;
+    margin-bottom: 10px;
+  }
+
+  p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #f0e6d2;
+  }
+
+  .launch {
+    margin: 20px 0;
+    color: #ffd700;
+    font-size: 18px;
+  }
+
+  input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+  }
+
+  button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+    background: #d4af37;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #ffd700;
+  }
+
+  .icons {
+    margin-top: 20px;
+  }
+
+  .icons a {
+    color: #f5deb3;
+    margin: 0 10px;
+    font-size: 20px;
+  }
+
+  .icons a:hover {
+    color: #ffd700;
+  }
+
+  .logo{
+    width: 90px;
+    margin-bottom: 15px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjwTIAxuAl4DuUF4dPMnOGzsOUNuzuKzz3Qg&s"alt="cahi culture logo"  class="logo">
+  <h1>Brew the Royal Tradition</h1>
+
+  <p>
+    Chai Culture offers a premium instant chai premix inspired by
+    royal Indian households, delivering rich taste and tradition.
+  </p>
+
+  <div class="launch">
+    Launching Soon <br>
+    <span id="timer"></span>
+  </div>
+
+  <input type="email" placeholder="Enter your email">
+  <button>Notify Me</button>
+
+  <div class="icons">
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-facebook"></i></a>
+    <a href="#"><i class="fab fa-twitter"></i></a>
+  </div>
+</div>
+
+<script>
+  const timer = document.getElementById("timer");
+  const launchDate = new Date("March 29, 2026 00:00:00").getTime();
+
+  setInterval(() => {
+    const now = new Date().getTime();
+    const diff = launchDate - now;
+
+    if (diff <= 0) {
+      timer.innerHTML = "We are live!";
+      return;
+    }
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    timer.innerHTML = days + " days remaining";
+  }, 1000);
+</script>
+
+</body>
+</html>
